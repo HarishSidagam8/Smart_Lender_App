@@ -116,8 +116,3 @@ The application will be available at: **http://127.0.0.1:5000/**
 ## 📝 Notes
 - The ML model strictly expects `int64` inputs. The Flask `app.py` script automatically converts the string data submitted from the HTML form into integers before passing it to XGBoost.
 - The `model_columns.pkl` file ensures that the feature order passed from the web form exactly matches the order the model was trained on, preventing silent prediction errors.
-
-## 🎬 Demo & Repository
-
-- **📁 GitHub Repository:** [https://github.com/bnvreddy/SmartLender.git](https://github.com/bnvreddy/SmartLender)
-- **🎥 Video Demonstration:** [Click here to watch the complete project demo](https://drive.google.com/drive/folders/1xhU8efltzNoP3jf46rjxoRIbz2S3G-b7)
